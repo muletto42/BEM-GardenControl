@@ -23,7 +23,7 @@
 #define MAIN_FirmwareName "GardenControl (Dev)"
 #define MAIN_OpenKnxId 0xAF
 #define MAIN_ApplicationNumber 17
-#define MAIN_ApplicationVersion 1
+#define MAIN_ApplicationVersion 21
 #define MAIN_ApplicationEncoding iso-8859-15
 #define MAIN_ParameterSize 16044
 #define MAIN_MaxKoNumber 939
@@ -7584,6 +7584,7 @@
 #define IRR_KoChFehlmenge 9
 #define IRR_KoChLaufzeit 10
 #define IRR_KoChWasserbilanzkonto 11
+#define IRR_KoChLetzterBewaesserungstag 12
 #define IRR_KoChZonenStatus 18
 #define IRR_KoChDiagnoseBewaesserunggesperrt 19
 
@@ -7611,6 +7612,8 @@
 #define KoIRR_ChLaufzeit                          (knx.getGroupObject(IRR_KoCalcNumber(IRR_KoChLaufzeit)))
 // Zone %C%: Wasserbilanzkonto
 #define KoIRR_ChWasserbilanzkonto                 (knx.getGroupObject(IRR_KoCalcNumber(IRR_KoChWasserbilanzkonto)))
+// Zone %C%: Letzter Bewässerungstag
+#define KoIRR_ChLetzterBewaesserungstag           (knx.getGroupObject(IRR_KoCalcNumber(IRR_KoChLetzterBewaesserungstag)))
 // Zone %C%: Zonenstatus
 #define KoIRR_ChZonenStatus                       (knx.getGroupObject(IRR_KoCalcNumber(IRR_KoChZonenStatus)))
 // Zone %C%: Bewässerung gesperrt
