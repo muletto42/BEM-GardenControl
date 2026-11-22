@@ -1,6 +1,6 @@
 #pragma once
 
-#define MAIN_Version "f433bf8"
+#define MAIN_Version "88f0349"
 #define KNX_Version "2.4.0+8e4c5bc"
 #define MODULE_Common_Version "1.9.1+66bc4af"
 #define MODULE_Common_Version_Major 1
@@ -22,12 +22,12 @@
 #define MODULE_BinaryInput_Version_Minor 4
 #define MODULE_BinaryInput_Version_Revision 0
 #define MODULE_BinaryInput_ETS 4
-#define MODULE_HardwareConfig_Version "1.0.0+0c5a94d"
+#define MODULE_HardwareConfig_Version "1.0.0+4f765dd"
 #define MODULE_HardwareConfig_Version_Major 1
 #define MODULE_HardwareConfig_Version_Minor 0
 #define MODULE_HardwareConfig_Version_Revision 0
 #define MODULE_HardwareConfig_ETS 16
-#define MODULE_Irrigation_Version "0.1.0+0885c75"
+#define MODULE_Irrigation_Version "0.1.0+e92fb9d"
 #define MODULE_Irrigation_Version_Major 0
 #define MODULE_Irrigation_Version_Minor 1
 #define MODULE_Irrigation_Version_Revision 0
